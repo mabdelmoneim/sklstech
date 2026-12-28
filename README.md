@@ -1,0 +1,21 @@
+# SKLSTECH
+
+A software company that builds websites, web platforms and business systems.
+
+**Website:** [sklstech.org](https://sklstech.org)
+
+![SKLSTECH home page](images/home.jpg)
+
+## Projects
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [SKLS RMS](https://meatly.rest) | Restaurant management system, used daily by the Meatly restaurant | Python, Django |
+| [HandyManuscript](https://github.com/mabdelmoneim/handymanuscript) | Manuscript submission, peer review and production | Laravel, Filament, Livewire |
+| [SKLS Publisher](https://github.com/mabdelmoneim/skls-publisher) | Website for scientific journals and articles | Laravel, Filament |
+| [Clothing Store POS](https://github.com/mabdelmoneim/clothing-store-pos) | Offline point of sale for clothing shops | Python, PySide6, QML |
+| [Mobile Phone Store POS](https://github.com/mabdelmoneim/phone-store-pos) | Offline point of sale for phone shops | Python, PySide6, QML |
+
+Also maintained: the [World Society for Virology website](https://ws-virology.org) and its [conference system](https://conference.ws-virology.org).
+
+Founded by [Mohamed Abdel-Moneim](https://github.com/mabdelmoneim).
