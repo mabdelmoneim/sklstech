@@ -10,7 +10,7 @@ A software company that builds websites, web platforms and business systems.
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [SKLS RMS](https://meatly.rest) | Restaurant management system, used daily by the Meatly restaurant | Python, Django |
+| [SKLS RMS](https://github.com/mabdelmoneim/skls-rms-showcase) | Restaurant management system, used daily by the Meatly restaurant | Python, Django |
 | [HandyManuscript](https://github.com/mabdelmoneim/handymanuscript) | Manuscript submission, peer review and production | Laravel, Filament, Livewire |
 | [SKLS Publisher](https://github.com/mabdelmoneim/skls-publisher) | Website for scientific journals and articles | Laravel, Filament |
 | [Clothing Store POS](https://github.com/mabdelmoneim/clothing-store-pos) | Offline point of sale for clothing shops | Python, PySide6, QML |
